@@ -1,0 +1,43 @@
+{
+  "beta_source": "fallback",
+  "wacc": {
+    "beta_unlevered": 0.5,
+    "market_de": 0.47428,
+    "beta_levered": 0.67745,
+    "cost_of_equity": 0.11042,
+    "pre_tax_cost_of_debt": 0.06839,
+    "after_tax_cost_of_debt": 0.05118,
+    "weight_equity": 0.6783,
+    "weight_debt": 0.3217,
+    "wacc": 0.09136
+  },
+  "fcff": {
+    "growth": 0.054,
+    "terminal_fcff": 12988.048,
+    "terminal_value": 347617.0125,
+    "pv_explicit": 30758.886,
+    "pv_terminal": 224519.8279,
+    "enterprise_value": 255278.7139,
+    "equity_value": 134390.9939,
+    "value_per_share": 144.4971,
+    "tv_share_of_ev": 0.8795,
+    "implied_ev_ebitda": 6.5347
+  },
+  "fcfe": {
+    "growth": 0.0542,
+    "terminal_fcfe": 14741.0292,
+    "terminal_value": 262428.4817,
+    "pv_explicit": 45005.4124,
+    "pv_terminal": 155443.1008,
+    "equity_value": 210525.7532,
+    "value_per_share": 226.3572,
+    "tv_share_of_equity": 0.7384
+  },
+  "relative_selected_ev_cr": 397204.0,
+  "relative_selected_value_per_share": 297.09,
+  "relative_peer_median_multiple": 13.5,
+  "market_ev_cr": 397023.0,
+  "market_ev_ebitda": 9.796,
+  "reverse_dcf_implied_wacc": 0.0784,
+  "reverse_dcf_implied_stable_roc": 0.15541
+}

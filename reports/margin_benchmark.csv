@@ -1,0 +1,9 @@
+company,segment,ebitda_margin,ev_ebitda_ttm
+Power Grid,Transmission (regulated),0.8851047511897192,
+NHPC,Hydro generation (regulated),0.55,19.5
+JSW Energy,Generation (merchant + RE),0.42,19.0
+Adani Energy Solutions,Transmission + distribution,0.33,21.0
+NTPC,Generation (regulated + RE),0.29,10.9
+CESC,Distribution + generation,0.25,8.9
+Torrent Power,Integrated utility,0.21,13.5
+Tata Power,Integrated utility,0.21,11.8

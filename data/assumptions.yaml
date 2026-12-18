@@ -1,0 +1,35 @@
+# Valuation date and market inputs ------------------------------------------
+valuation_date: 2025-05-30
+share_price: 296.9            # Rs, used only for market-implied comparisons
+risk_free_rate: 0.0630        # 10-year G-sec yield around the valuation date
+equity_risk_premium: 0.0700   # mature-market ERP + India country premium
+tax_rate: 0.2517              # 22% base + surcharge + cess (s.115BAA)
+pre_tax_cost_of_debt: null    # null -> finance costs / average borrowings
+
+# Bottom-up beta ------------------------------------------------------------
+# Unlevered beta = median of regression betas of listed Indian power peers,
+# unlevered with Hamada. Refreshed by notebooks/01 (writes data/beta_regression.csv);
+# this fallback is used only if that file is absent.
+unlevered_beta_fallback: 0.50
+
+# Explicit forecast FY26-FY30 -------------------------------------------------
+forecast_years: [FY26, FY27, FY28, FY29, FY30]
+revenue_growth: [0.040, 0.070, 0.095, 0.105, 0.100]   # follows capitalisation of the capex pipeline
+ebitda_margin:  [0.880, 0.880, 0.878, 0.876, 0.875]
+da_pct_revenue: [0.280, 0.276, 0.272, 0.270, 0.268]
+capex_cr:       [28000, 32000, 35000, 35000, 32000]
+nwc_pct_delta_revenue: 0.10
+debt_funding_share: 0.70      # regulatory 70:30 debt-equity norm on new assets
+
+# Stable growth (fundamental) --------------------------------------------------
+# FCFF: g = reinvestment rate x return on capital
+stable_return_on_capital: 0.090
+stable_reinvestment_rate: 0.600
+# FCFE: g = retention ratio x ROE
+stable_roe: 0.155
+stable_retention_ratio: 0.350
+stable_beta_levered: null     # null -> keep explicit-period beta
+
+# Relative valuation ------------------------------------------------------------
+selected_ev_ebitda: 9.8       # see docs/relative_valuation.md for the choice
+ebitda_fy25_reported: 40531   # Integrated Annual Report FY2024-25

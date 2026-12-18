@@ -1,0 +1,8 @@
+company,ticker,segment,ev_ebitda_ttm,ebitda_margin,debt_to_equity,note
+NTPC,NTPC.NS,Generation (regulated + RE),10.9,0.29,1.30,approximate snapshot May-2025
+NHPC,NHPC.NS,Hydro generation (regulated),19.5,0.55,0.80,approximate snapshot May-2025
+Tata Power,TATAPOWER.NS,Integrated utility,11.8,0.21,1.25,approximate snapshot May-2025
+Torrent Power,TORNTPOWER.NS,Integrated utility,13.5,0.21,0.60,approximate snapshot May-2025
+CESC,CESC.NS,Distribution + generation,8.9,0.25,1.35,approximate snapshot May-2025
+Adani Energy Solutions,ADANIENSOL.NS,Transmission + distribution,21.0,0.33,1.90,approximate snapshot May-2025
+JSW Energy,JSWENERGY.NS,Generation (merchant + RE),19.0,0.42,1.60,approximate snapshot May-2025

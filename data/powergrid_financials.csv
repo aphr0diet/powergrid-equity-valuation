@@ -1,0 +1,21 @@
+line_item,FY2023-24,FY2024-25,unit,note
+revenue_from_operations,45843.10,45792.32,Rs Cr,Consolidated P&L
+other_income,1070.02,1667.06,Rs Cr,
+employee_benefits_expense,2434.44,2604.40,Rs Cr,
+other_expenses,3505.77,4122.55,Rs Cr,
+finance_costs,8772.75,8700.13,Rs Cr,
+depreciation_amortisation,13095.27,12904.15,Rs Cr,
+tax_expense,2940.79,3772.76,Rs Cr,
+profit_after_tax,15573.16,15521.44,Rs Cr,
+total_equity,87145.11,92662.81,Rs Cr,Consolidated balance sheet
+borrowings_non_current,105066.95,109857.95,Rs Cr,
+borrowings_current,18381.67,21107.01,Rs Cr,
+cash_and_equivalents,3463.95,3796.79,Rs Cr,
+other_bank_balances,4031.17,6280.45,Rs Cr,
+property_plant_equipment,176222.51,170885.68,Rs Cr,
+capital_work_in_progress,18081.73,33268.69,Rs Cr,
+trade_receivables,11539.63,7964.75,Rs Cr,
+trade_payables,371.36,620.44,Rs Cr,MSME + other creditors
+capex,12500.00,26255.00,Rs Cr,Reported capital expenditure (consolidated)
+dividend_per_share,,9.00,Rs,FY25 total incl. interims (final Rs 1.25)
+shares_outstanding,930.06,930.06,crore,Paid-up capital Rs 9300.60 Cr at Rs 10 face value

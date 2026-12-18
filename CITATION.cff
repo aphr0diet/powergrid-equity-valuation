@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Power Grid Corporation of India: DCF and Relative Valuation"
+abstract: "Five-year FCFF/FCFE valuation of Power Grid with a bottom-up regression-beta WACC, fundamental terminal growth and EV/EBITDA peer benchmarking; formula-driven Excel model included."
+authors:
+  - family-names: Agarwal
+    given-names: Dhairya
+    affiliation: "BITS Pilani, Hyderabad Campus"
+date-released: 2026-12-18
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/"
+keywords:
+  - equity valuation
+  - DCF
+  - WACC
+  - relative valuation
+  - Power Grid
